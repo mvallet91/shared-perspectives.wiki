@@ -1,0 +1,1 @@
+In a nutshell, in this section we attempt to put similar reviews together. 
