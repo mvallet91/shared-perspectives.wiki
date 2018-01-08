@@ -1,0 +1,1 @@
+For most of the thesis, a prototype wasn't really required, since simulations don't need to see pretty interfaces with pictures. However, it is the goal of all this work, so we give it our best try. This is still in progress and can always be improved.
