@@ -1,0 +1,1 @@
+QBE is a user-focused process, therefore it is assumed in this work that the goal is that the user finds a movie. But we are working on the premise that movies are experienced, and this experience is subjective, the way we write reviews is subjective, and the way we read other people's reviews makes it even subjective-er! Therefore, the evaluation of this system is a challenge.
