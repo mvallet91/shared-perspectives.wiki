@@ -23,7 +23,7 @@ Evaluation:
 
 ***
 Applications:
-[Prototype](https://github.com/mvallet91/shared-perspectives/wiki/Prototype)
+* [Prototype](https://github.com/mvallet91/shared-perspectives/wiki/Prototype)
 
 ***
 
