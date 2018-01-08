@@ -1,0 +1,3 @@
+Feature Extraction mostly uses Natural Language Processing tools to encode the perceptions of users from the reviews into values for a system. Information Systems (or computers in general) struggle to understand our messy language, so we need to transform it into values, often numerical, so it can process them correctly.
+
+In the text of my thesis, I talk about Explicit and Implicit Perceptual Features, this is from the "human interpretation" point of view. Some extraction algorithms have features such as "acting" and "directing", while others 
