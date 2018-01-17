@@ -29,5 +29,3 @@ Applications:
 * [Prototype](https://github.com/mvallet91/shared-perspectives/wiki/Prototype)
 
 ***
-
-**Disclaimer**: The code is not optimal, many for loops could be lambdas, some lists would be better as some special dictionary, etc. But during the processing and implementation I wasn't feeling very adventurous (like using a calculator to do 2+2 in a test, just to be sure). I'll be working on this continuously.
